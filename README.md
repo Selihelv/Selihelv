@@ -17,7 +17,7 @@ Passionate about building clean, scalable backend applications and continuously 
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
----
+
  
 # 👨‍💻 About Me
  
@@ -36,7 +36,7 @@ Passionate about building clean, scalable backend applications and continuously 
  
 - ☕ Master Spring Boot & Spring Security
 - 💼 Land my first Backend Developer role
----
+
  
 # 🚀 Featured Project: ComplianceHub API
  
@@ -51,7 +51,7 @@ A RESTful backend built with Spring Boot to manage compliance documentation for 
  
 👉 [View the repository](https://github.com/Selihelv/portfolio_ComplianceHubAPI)
  
----
+
  
 # 🌱 Currently Learning
  
@@ -59,7 +59,7 @@ A RESTful backend built with Spring Boot to manage compliance documentation for 
 - Clean Architecture
 - GitHub Actions
 - Docker
----
+
  
 # 🛠️ Tech Stack
  
@@ -92,7 +92,7 @@ A RESTful backend built with Spring Boot to manage compliance documentation for 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea)
  
----
+
  
 ## 🏆 Certifications
  
