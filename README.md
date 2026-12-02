@@ -109,7 +109,7 @@ Built with **Lovable** (AI-assisted development) on React/TypeScript and Supabas
  
 ## 🏆 Certifications
  
-- Java Backend Development Bootcamp - Ironhack, 2026
+- Java AI Backend Development Bootcamp - Ironhack, 2026
 ---
  
 # 📫 Let's Connect
