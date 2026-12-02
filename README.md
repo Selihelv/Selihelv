@@ -21,7 +21,7 @@ Passionate about building clean, scalable backend applications and continuously 
  
 # 👨‍💻 About Me
  
-- 🌱 Transitioning into software development after several years in customer-facing roles.
+- 🌱 Transitioning into software development after nearly four years at Amazon working with marketplace sellers (Seller Engagement & Amazon Ads).
 - ☕ Specialized in **Java Backend Development**.
 - 📚 Always learning new technologies and backend best practices.
 - 🌍 Based in Barcelona, Spain.
@@ -47,7 +47,7 @@ A RESTful backend built with Spring Boot to manage compliance documentation for 
 - 📄 **Document workflow**: sellers submit compliance documents, agents review them, regulation managers maintain the rules per country and marketplace
 - 🤖 **AI chat assistant** built with Spring AI and OpenAI, with conversation memory and tool calling
 - 🗄️ **MySQL** persistence with Spring Data JPA
-**Stack:** Java • Spring Boot • Spring Security • Spring Data JPA • Spring AI • MySQL • Maven
+- 🛠️ **Stack:** Java • Spring Boot • Spring Security • Spring Data JPA • Spring AI • MySQL • Maven
  
 👉 [View the repository](https://github.com/Selihelv/portfolio_ComplianceHubAPI)
  
