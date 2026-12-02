@@ -63,7 +63,6 @@ A management app for a cat welfare association in Barcelona, used by volunteers 
 
 Built with **Lovable** (AI-assisted development) on React/TypeScript and Supabase (PostgreSQL). I identified the need as a volunteer, defined the features and data model, and iterated with the team until it was in daily use.
 
-🔜 **Next step:** replacing the Supabase backend with my own **Spring Boot REST API**.
 
 👉 [Repository](https://github.com/Selihelv/barcelonagatigos) · [Live app](https://barcelonagatigos.lovable.app)
  
