@@ -51,7 +51,21 @@ A RESTful backend built with Spring Boot to manage compliance documentation for 
  
 👉 [View the repository](https://github.com/Selihelv/portfolio_ComplianceHubAPI)
  
+# 🐾 Other Projects: Barcelona Gat i Gos
 
+A management app for a cat welfare association in Barcelona, used by volunteers to run the feeding shifts and care of street cat colonies.
+
+- 📅 Shift scheduling and calendar per colony
+- 🐱 Cat records, treatments linked to shifts and TNR (CER) campaigns
+- ⚠️ Incident reporting and supply tracking
+- 👥 Volunteer, coordinator and admin roles
+- 📊 Exportable reports for the association
+
+Built with **Lovable** (AI-assisted development) on React/TypeScript and Supabase (PostgreSQL). I identified the need as a volunteer, defined the features and data model, and iterated with the team until it was in daily use.
+
+🔜 **Next step:** replacing the Supabase backend with my own **Spring Boot REST API**.
+
+👉 [Repository](https://github.com/Selihelv/barcelonagatigos) · [Live app](https://barcelonagatigos.lovable.app)
  
 # 🌱 Currently Learning
  
