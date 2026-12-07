@@ -50,6 +50,20 @@ A RESTful backend built with Spring Boot to manage compliance documentation for 
 - 🛠️ **Stack:** Java • Spring Boot • Spring Security • Spring Data JPA • Spring AI • MySQL • Maven
  
 👉 [View the repository](https://github.com/Selihelv/portfolio_ComplianceHubAPI)
+
+# ᚾ In Progress: Nornir
+
+A REST API for Norse rune readings (Elder Futhark). The user picks a spread, the app draws runes at random and explains each one according to its position in the spread.
+
+- 🔮 **25 runes** of the Elder Futhark, with symbol, translation, keywords and meanings
+- 🃏 **Spread types**: one-rune spread and three-rune spread (past, present, future), designed so new spreads can be added easily
+- 🔄 **Reversed runes** that change the meaning, with logic for symmetrical runes that can't be reversed
+- 🧱 **Relational data model** for runes, spread types, positions and meanings by position
+- 🛠️ **Stack:** Java 21 • Spring Boot • Spring Data JPA • Validation • MySQL • JUnit 5 • Maven
+
+🚧 Work in progress: data model and data loading are in place; next up are the endpoints, reading logic and tests.
+
+👉 [View the repository](https://github.com/Selihelv/Nornir)
  
 # 🐾 Other Projects: Barcelona Gat i Gos
 
