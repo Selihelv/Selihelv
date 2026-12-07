@@ -49,7 +49,7 @@ A RESTful backend built with Spring Boot to manage compliance documentation for 
 - 🗄️ **MySQL** persistence with Spring Data JPA
 - 🛠️ **Stack:** Java • Spring Boot • Spring Security • Spring Data JPA • Spring AI • MySQL • Maven
  
-👉 [View the repository](https://github.com/Selihelv/portfolio_ComplianceHubAPI)
+👉 [View the repository](https://github.com/Selihelv/ComplianceHubAPI)
 
 # ᚾ In Progress: Nornir
 
